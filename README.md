@@ -1,16 +1,45 @@
 # Dev Confessions
 
-An anonymous confession app for developers to share their bugs, deadline stress, imposter syndrome, and vibe-coding sessions.
+A simple Node.js and Express API for anonymously posting and retrieving developer confessions.
 
-## Endpoints
+## Refactoring Project
 
-- GET /api/v1/confessions
-- POST /api/v1/confessions
-- GET /api/v1/confessions/:id
-- GET /api/v1/confessions/category/:cat
-- DELETE /api/v1/confessions/:id
+This repository contains the refactored version of the Dev Confessions application for Kalvium Challenge #6: Codebase Refactoring with AI Agents.
 
-## Run with:
-npm install && npm start
+The original application contained routing, business logic, validation, data handling and server configuration inside a single `app.js` file.
 
-## Port: 3000
+The application has been reorganized to improve maintainability while preserving its existing API behavior.
+
+## Refactoring Changes
+
+The project includes:
+
+- Meaningful variable names
+- Single-responsibility functions
+- MVC folder structure
+- Environment variables
+- Centralized category configuration
+- Inline comments
+- Refactoring documentation
+
+## Project Structure
+
+```text
+dev-confessions-refactor/
+│
+├── routes/
+│   └── confessionRoutes.js
+│
+├── controllers/
+│   └── confessionController.js
+│
+├── services/
+│   └── confessionService.js
+│
+├── app.js
+├── AUDIT.md
+├── CHANGES.md
+├── .env.example
+├── .gitignore
+├── package.json
+└── package-lock.json
